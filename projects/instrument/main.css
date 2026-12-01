@@ -1,0 +1,14 @@
+body {
+        background-color: black;
+        color: whitesmoke;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "lores-12", sans-serif;
+}
+
+
+.key-display {
+        font-size: 150px;
+}
