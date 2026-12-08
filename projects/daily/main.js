@@ -1,4 +1,5 @@
 // original code from https://github.com/severinbunse/Javascript-2026-examples/blob/main/2026-11-05-localstorage/list-of-words/index.html
+// understanding local storage: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage 
 // expanded and modified by me for "daily use website" project.
 
 const wordInput = document.querySelector('#wordInput');

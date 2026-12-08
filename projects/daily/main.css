@@ -44,6 +44,7 @@ body{
     resize: none;
     border-color: #081821;
     opacity: 50%;
+    border-radius: 1%;
 }
 
 #addButton{

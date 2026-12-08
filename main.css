@@ -1,61 +1,127 @@
 body {
   background-color: #0000ff;
   font-size: 90px;
-  margin: 10px;
+  margin: 0;
+  /* background: linear-gradient(90deg,#82e00c,#82e00c, #0000ff); */
+  background-size: 500% 500%;
+  color:  white;
+  min-height:  100vh;
+  /* animation: gradient 5s ease infinite; */
+  animation: rotate-bg-color 25s infinite;
+  z-index: -1;
 }
-h1{
+
+.bar{
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: #0000ff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 5;
+
+}
+p {
   color: aliceblue;
 font-family: "twenyfournonetyone", sans-serif;
 font-weight: 400;
 font-style: normal;
+  font-size: 10px;
 }
 a{
 color: #82e00c;
-font-size: 50px;
+font-size: 10px;
 text-decoration: none;
 }
-.wrapper h1{
-  font-size: 10px;
-}
+
+
 .entries{
-  position: absolute;
-  top: 150px;
-  line-height: 160px;
-  text-align: right;
-  justify-self: right;
+  display: grid;
+  box-sizing: border-box;
+  height: 100vh;
+  padding: 50px;
+  grid-template-columns: repeat(8,1fr);
+  grid-template-rows: repeat(8,1fr);
   font-family: "twenyfournonetyone", sans-serif;
-font-weight: 400;
-font-style: normal;
+
+/* font-weight: 400; */
+/* font-style: normal; */
 }
 
-h2{
+/* h2{
   font-family: adelphi-pe-variable, sans-serif;
   font-variation-settings: "slnt" 0, "opsz" 6, "wght" 900;
-}
-.intro {
-  position: absolute;
-  right:0px;
-  background-color: #0000ff;
-  background: linear-gradient(90deg,#82e00c,#82e00c, #0000ff);
-  background-size: 500% 500%;
-  color:  white;
-  height:  100vh;
-  animation: gradient 5s ease infinite;
-  z-index: -1;
-}
-.headline {
-  position: relative;
-  left: 40px;
-  color: #0000ff;
-  bottom: 90px;
-}
-@keyframes gradient {
+} */
+
+
+/* @keyframes gradient {
     0%{background-position:0% 50%}
     50%{background-position:100% 50%}
     100%{background-position:0% 50%}
-}
+} */
 
 .entries :hover{
-  font-size: 70px;
-  letter-spacing: 50px;
+  letter-spacing: 30px;
+}
+
+.walk{
+  grid-column: 1/2;
+  grid-row: 2/3;
+}
+
+.recipe{
+  grid-column: 2/3;
+  grid-row: 4/5;
+}
+
+.visual{
+  grid-column: 3/4;
+  grid-row: 6/7;
+}
+
+.description{
+  grid-column: 4/5;
+  grid-row: 2/3;
+}
+
+.clock{
+  grid-column: 8/-1;
+  grid-row: 1/2;
+}
+
+.zine{
+  grid-column: 6/7;
+  grid-row: 3/4;
+}
+
+.instrument{
+  grid-column: 7/8;
+  grid-row: 5/6;
+}
+
+.daily{
+  grid-column: 5/6;
+  grid-row: 4/5;
+}
+
+@keyframes rotate-bg-color {
+  0% {
+    background-color: #82e00c;
+  }
+  25% {
+    background-color: #0000ff;
+  }
+  50% {
+    background-color: #82e00c;
+  }
+  75% {
+    background-color: #0000ff;
+  }
+  100% {
+    background-color: #82e00c;
+  }
 }
