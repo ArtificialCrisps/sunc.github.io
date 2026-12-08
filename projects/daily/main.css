@@ -1,0 +1,90 @@
+body{
+    margin: 10px;
+    animation: rotate-bg-color 50s infinite;
+    /* https://prismic.io/blog/css-background-effects */
+    font-family: "twenyfournonetyone", sans-serif;
+}
+
+.bar{
+    box-sizing: border-box;
+    padding: 10px;
+    color: whitesmoke;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 5;
+
+}
+
+.bar a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+
+.container{
+    min-height: 100vh;
+    display: grid;
+    box-sizing: border-box;
+    gap:20px;
+    grid-template-columns: repeat(10,1fr);
+    grid-template-rows: repeat(10,minmax(0,1fr));
+}
+
+#wordInput{
+    background-color: #081821;
+    color: white;
+    padding: 10px;
+    grid-column: 3/9;
+    grid-row: 3/6;
+    resize: none;
+    border-color: #081821;
+    opacity: 50%;
+}
+
+#addButton{
+    border-color: gainsboro;
+    background-color: gainsboro;
+    color: 081821;
+    font-size: 20px;
+    grid-column: 5/7;
+    grid-row: 7/8;
+    font-family: "twenyfournonetyone", sans-serif;
+}
+
+.dreamArchive{
+    min-height: 100vh;
+    display: grid;
+    box-sizing: border-box;
+    gap:20px;
+    grid-template-columns: repeat(10,1fr);
+    grid-template-rows: repeat(10,minmax(0,1fr));
+}
+
+#list{
+    color: whitesmoke;
+    grid-column: 3/9;
+    overflow-wrap: anywhere;
+}
+
+@keyframes rotate-bg-color {
+  0% {
+    background-color: #020A0D;
+  }
+  25% {
+    background-color: #081821;
+  }
+  50% {
+    background-color: #091820;
+  }
+  75% {
+    background-color: #081821;
+  }
+  100% {
+    background-color: #020A0D;
+  }
+}
