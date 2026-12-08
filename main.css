@@ -68,6 +68,25 @@ text-decoration: none;
   letter-spacing: 30px;
 }
 
+.hello{
+  grid-column: 3/4;
+  grid-row: 2/3;
+}
+
+.hello p{
+  color: #0000ff;
+}
+
+.welcome{
+  grid-column: 3/4;
+  grid-row: 4/5;
+}
+
+.welcome p{
+  color: #0000ff;
+}
+
+
 .walk{
   grid-column: 1/2;
   grid-row: 2/3;

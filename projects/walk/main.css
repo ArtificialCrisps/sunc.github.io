@@ -6,7 +6,8 @@
     --text-color: #181716;
 
     --bg-color: gainsboro;
-    --box-color:lightgray;
+    --box-color:gray;
+    --boxspecial-color:gray;
     --hover-color:lime;
     --hover-bg-color:whitesmoke;
 
@@ -49,6 +50,22 @@ body{
     color: var(--hover-color);
 }
 
+.box_hidespecial{
+    box-sizing: border-box;
+    padding: 55px 10px 2px 5px;
+    width: 140px;
+    height: 189px;
+    background-color:var(--boxspecial-color);
+    font-size: var(--font-size-base);
+    color: var(--boxspecial-color);
+    font-family: var(--font-family);
+}
+
+.box_hidespecial:hover{
+    background-color: var(--hover-bg-color);
+    color: var(--hover-color);
+}
+
 .box_text:hover{
     background-color: var(--hover-bg-color);
     color: var(--hover-color);
@@ -56,13 +73,20 @@ body{
 
 a{
     text-decoration: none;
-    color: var(--box-color);
+    color: gray;
 }
 
 a:hover{
-    color: lime;
+    color: orangered;
 }
 
 p{
     justify-self: center;
+}
+
+.bottombar{
+    box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
 }

@@ -62,7 +62,10 @@ body{
     color: var(--hover-color);
 }
 
-
+.row1:hover{
+    background-color: orangered;
+    color: var(--hover-color);
+}
 
 a{
     text-decoration: none;
@@ -70,7 +73,7 @@ a{
 }
 
 a:hover{
-    color: lime;
+    color: orangered;
 }
 
 .row1{

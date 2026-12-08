@@ -19,3 +19,19 @@ h1{
 .content :hover{
     font-size: 50px;
 }
+
+a:hover{
+    font-size: 50px;
+}
+
+.bar{
+    box-sizing: border-box;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: left;
+    z-index: 5;
+}

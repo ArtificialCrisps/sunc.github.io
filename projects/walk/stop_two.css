@@ -8,7 +8,7 @@
 
     --bg-color: gainsboro;
     --box-color:lightgray;
-    --hover-color:lime;
+    --hover-color:orangered;
     --hover-bg-color:whitesmoke;
     --row1-bg-color:mediumspringgreen;
     --row2-bg-color:cyan;
@@ -75,7 +75,7 @@ a{
 }
 
 a:hover{
-    color: lime;
+    color: orangered;
 }
 
 p{
