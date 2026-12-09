@@ -12,3 +12,16 @@ body {
 .key-display {
         font-size: 150px;
 }
+
+.homepage{
+        position: fixed;
+        z-index: 5;
+        font-family: "lores-12", sans-serif;
+        top: 5vh;
+        left:5vh;
+}
+
+a{
+        text-decoration: none;
+        color:whitesmoke;
+}

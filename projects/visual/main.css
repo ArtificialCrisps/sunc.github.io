@@ -165,3 +165,14 @@ p{
     font-size: small;
 }
 
+.bottombar{
+    box-sizing: border-box;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}

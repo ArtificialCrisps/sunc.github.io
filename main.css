@@ -7,7 +7,9 @@ body {
   color:  white;
   min-height:  100vh;
   /* animation: gradient 5s ease infinite; */
-  animation: rotate-bg-color 25s infinite;
+  /* animation: rotate-bg-color 25s infinite; */
+  animation: rotate-bg-color 25s 1;
+  /* I changed the animation based on today's feedback so it only play once as an opening animation. Hope it improves the user experience! */
   z-index: -1;
 }
 
@@ -131,16 +133,7 @@ text-decoration: none;
   0% {
     background-color: #82e00c;
   }
-  25% {
-    background-color: #0000ff;
-  }
-  50% {
-    background-color: #82e00c;
-  }
-  75% {
-    background-color: #0000ff;
-  }
   100% {
-    background-color: #82e00c;
+    background-color: #0000ff;
   }
 }
